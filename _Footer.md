@@ -1,0 +1,1 @@
+Microsoft security is a market leader. Try out MS Sentinel for yourself [Log Analytics Demo](https://aka.ms/lademo).
