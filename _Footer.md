@@ -1,1 +1,2 @@
-Microsoft security is a market leader. Try out MS Sentinel for yourself [Log Analytics Demo](https://aka.ms/lademo).
+Microsoft security is a market leader. It offers pre-integrated industry leading security solutions, which are cloud ready to being with. 
+Try out MS Log Analytics for yourself at [Log Analytics Demo](https://aka.ms/lademo).
